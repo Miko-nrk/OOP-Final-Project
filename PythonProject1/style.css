@@ -1,0 +1,494 @@
+#title_label{
+    font-size: 30px;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-weight: bold;
+    padding-right: 120px;
+    padding-top: 10px;
+    color: hsla(210, 20%, 93%, 1.0);
+}
+#borrow_return{
+    font-size: 30px;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-weight: bold;
+    padding-right: 120px;
+    padding-top: 10px;
+    color: hsla(210, 20%, 93%, 1.0);
+}
+
+#inventory_title{
+    font-size: 30px;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-weight: bold;
+    padding-right: 120px;
+    padding-top: 10px;
+    color: hsla(210, 20%, 93%, 1.0);
+}
+
+#mainPanel{
+    background-color: hsla(217, 28%, 15%, 1.0);
+}
+#sidebarFrame{
+    background-color: hsla(218, 32%, 11%, 1.0);
+}
+#equipment_hub{
+    color: hsla(210, 20%, 93%, 1.0);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#btn_dashboard{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    color: hsla(210, 20%, 93%, 1.0);
+    padding-left: 3px;
+    border: none;
+}
+#btn_dashboard:hover{
+    background-color: hsla(210, 20%, 93%, 1.0);
+    border-left: 3px solid #38bdf8;
+    color: black;
+}
+#btn_dashboard:pressed{
+    background-color: hsla(217, 30%, 14%, 0.9);
+    border-left: 3px solid #0ea5e9;
+    padding-left: 15px;
+}
+#btn_dashboard:checked{
+    background-color: hsla(210, 20%, 93%, 1.0);
+    color: black;
+    border-left: 3px solid #0ea5e9;
+    padding-left: 15px;
+}
+
+#btn_borrow{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    color: hsla(210, 20%, 93%, 1.0);
+    padding-left: 3px;
+    border: none;
+}
+#btn_borrow:hover{
+    background-color: hsla(210, 20%, 93%, 1.0);
+    border-left: 3px solid #38bdf8;
+    color: black;
+}
+#btn_borrow:pressed{
+    background-color: hsla(217, 30%, 14%, 0.9);
+    border-left: 3px solid #0ea5e9;
+    padding-left: 15px;
+}
+#btn_borrow:checked{
+    background-color: hsla(210, 20%, 93%, 1.0);
+    color: black;
+    border-left: 3px solid #0ea5e9;
+    padding-left: 15px;
+}
+
+
+#btn_inventory{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    color: hsla(210, 20%, 93%, 1.0);
+    padding-left: 3px;
+    border: none;
+}
+#btn_inventory:hover{
+    background-color: hsla(210, 20%, 93%, 1.0);
+    border-left: 3px solid #38bdf8;
+    color: black;
+}
+#btn_inventory:pressed{
+    background-color: hsla(217, 30%, 14%, 0.9);
+    border-left: 3px solid #0ea5e9;
+    padding-left: 15px;
+}
+#btn_inventory:checked{
+    background-color: hsla(210, 20%, 93%, 1.0);
+    color: black;
+    border-left: 3px solid #0ea5e9;
+    padding-left: 15px;
+}
+
+
+#btn_livesync{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 20px;
+    text-align: left;
+    color: hsla(210, 20%, 93%, 1.0);
+    padding-left: 5px;
+    border: none;
+}
+#btn_livesyncStatus{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 20px;
+    text-align: left;
+    color: hsla(210, 20%, 93%, 1.0);
+    padding-left: 5px;
+    border: none;
+}
+#server_status{
+    background-color: lightgray;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 8px 14px;
+}
+#card_title{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: hsla(210, 20%, 93%, 1.0);
+}
+#field_label {
+    font-size: 17px;
+    margin-top: 4px;
+}
+#btn_borrow_equipment{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: white;
+    font-weight: bold;
+    background-color: #64748b;
+    border-radius: 10px;
+}
+#btn_borrow_equipment:hover{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: white;
+    font-weight: bold;
+    background-color: #14b8a6;
+    border-radius: 10px;
+}
+#btn_borrow_equipment:pressed{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: white;
+    font-weight: bold;
+    background-color: #0d9488;
+    border-radius: 10px;
+    padding-left: 15px;
+}
+
+#btn_return_equipment{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: white;
+    font-weight: bold;
+    background-color: #64748b;
+    border-radius: 10px;
+}
+#btn_return_equipment:hover{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: white;
+    font-weight: bold;
+    background-color: #14b8a6;
+    border-radius: 10px;
+}
+#btn_return_equipment:pressed{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: white;
+    font-weight: bold;
+    background-color: #0d9488;
+    border-radius: 10px;
+    padding-left: 15px;
+}
+#avatar{
+    background-color: hsla(217, 22%, 26%, 1.0);
+    border: 1px solid hsla(217, 20%, 35%, 1.0);
+    border-radius: 8px;
+    font-size: 38px;
+}
+QLineEdit#student_id_input, QLineEdit#form_input, QComboBox#form_input{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    background-color: hsla(218, 32%, 11%, 1.0);
+    border: 1px solid hsla(217, 20%, 35%, 1.0);
+    border-radius: 6px;
+    color: hsla(210, 20%, 93%, 1.0);
+    font-size: 17px;
+    padding: 8px 10px;
+}
+QLineEdit#student_id_input{
+    border-radius: 6px;
+}
+QComboBox#form_input QAbstractItemView {
+    background-color: hsla(218, 32%, 11%, 1.0);
+    color: hsla(210, 20%, 93%, 1.0);
+    selection-background-color: #0d9488;
+}
+#inventory_table{
+    background-color: transparent;
+    border: 1px solid hsla(217, 20%, 30%, 1.0);
+    border-radius: 6px;
+    color: hsla(210, 20%, 93%, 1.0);
+    font-size: 17px;
+    gridline-color: transparent;
+}
+#inventory_table::item:selected{
+    background-color: hsla(217, 22%, 26%, 1.0);
+    color: hsla(210, 20%, 93%, 1.0);
+}
+QHeaderView::section{
+    background-color: hsla(217, 22%, 27%, 1.0);
+    color: hsla(210, 20%, 93%, 1.0);
+    font-size: 17px;
+    border: none;
+    padding: 8px;
+}
+QTableWidget#inventory_table QWidget {
+    background-color: transparent;
+}
+#badge{
+    border-radius: 11px;
+    padding: 2px 12px;
+}
+#badge[status="AVAILABLE"]{
+    background-color: #15803d;
+    border-radius: 10px;
+    color: #dcfce7;
+}
+#badge[status="BORROWED"]{
+    background-color: #a16207;
+    border-radius: 10px;
+    color: #fef9c3;
+}
+#badge[status="MAINTENANCE"]{
+    background-color: #b91c1c;
+    border-radius: 10px;
+    color: #fee2e2;
+}
+#borrower_label{
+    font-size: 15px;
+}
+#event_log{
+    background-color: hsla(218, 32%, 11%, 1.0);
+    border: 1px solid hsla(217, 20%, 35%, 1.0);
+    border-radius: 6px;
+    color: hsla(210, 20%, 93%, 1.0);
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 15px;
+    padding: 6px;
+}
+
+QFrame#stat_card{
+    background-color: hsla(218, 32%, 11%, 1.0);
+    border: 1px solid hsla(217, 20%, 30%, 1.0);
+    border-radius: 10px;
+}
+QLabel#stat_caption{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 17px;
+    color: hsla(215, 16%, 65%, 1.0);
+    background: transparent;
+}
+QLabel#stat_number{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 38px;
+    font-weight: bold;
+    color: hsla(210, 20%, 93%, 1.0);
+    border-radius: 20px;
+    background-color: hsla(217, 22%, 26%, 1.0);
+}
+QLabel#stat_badge{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 9px;
+    padding: 2px 10px;
+}
+QLabel#stat_badge[status="AVAILABLE"]{
+    background-color: #15803d;
+    color: #dcfce7;
+}
+QLabel#stat_badge[status="BORROWED"]{
+    background-color: #a16207;
+    color: #fef9c3;
+}
+QLabel#stat_badge[status="MAINTENANCE"]{
+    background-color: #b91c1c;
+    color: #fee2e2;
+}
+QProgressBar#category_bar{
+    background-color: hsla(217, 22%, 26%, 1.0);
+    border: none;
+    border-radius: 5px;
+}
+QProgressBar#category_bar::chunk{
+    background-color: #38bdf8;
+    border-radius: 5px;
+}
+QPushButton#btn_add_equipment{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    background-color: #15803d;
+    color: hsla(210, 20%, 93%, 1.0);
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 0 20px;
+}
+#btn_add_equipment:hover{
+    background-color: #14b8a6;
+}
+#btn_add_equipment:pressed{
+    background-color: #0d9488;
+    padding-right: 10px;
+}
+QPushButton#btn_remove_equipment{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    background-color: #b91c1c;
+    color: hsla(210, 20%, 93%, 1.0);
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 0 20px;
+}
+#btn_remove_equipment:hover{
+    background-color: #dc2626;
+}
+#btn_remove_equipment:pressed{
+    background-color: #991b1b;
+    padding-right: 10px;
+}
+QLineEdit#form_input{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    background-color: hsla(218, 32%, 11%);
+    border-radius: 10px;
+    color: hsla(210, 20%, 93%, 1.0);
+}
+QLabel#field_label{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-weight: bold;
+    color: hsla(210, 20%, 93%, 1.0);
+}
+QDialog#add_dialog{
+    background-color: hsla(217, 28%, 15%, 1.0);
+}
+QPushButton#btn_cancel{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: white;
+    font-weight: bold;
+    background-color: #64748b;
+    border-radius: 10px;
+}
+QPushButton#btn_cancel:hover{
+    background-color: #475569;
+}
+QPushButton#btn_cancel:pressed{
+    background-color: #dc2626;
+    padding-left: 10px;
+}
+QPushButton#btn_confirm{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    background-color: #15803d;;
+}
+QPushButton#btn_confirm:hover{
+    background-color: #14b8a6;
+}
+QPushButton#btn_confirm:pressed{
+    background-color: #14b8a6;
+    padding-left: 10px;
+}
+QSpinBox#form_input{
+    background-color: #64748b;
+    color: white;
+    font-weight: bold;
+}
+#inventory_table::item{
+    padding-left: 10px;
+}
+QTableWidget#inventory_table QPushButton#btn_action{
+    background-color: transparent;
+    border: none;
+    color: hsla(210, 20%, 93%, 1.0);
+    font-size: 20px;
+    font-weight: bold;
+}
+QTableWidget#inventory_table QPushButton#btn_action:hover{
+    background-color: hsla(217, 22%, 26%, 1.0);
+    border-radius: 6px;
+}
+QMenu{
+    background-color: hsla(218, 32%, 11%, 1.0);
+    color: hsla(210, 20%, 93%, 1.0);
+    border: 1px solid hsla(217, 20%, 35%, 1.0);
+    padding: 4px;
+}
+QMenu::item{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 17px;
+    padding: 8px 24px;
+}
+QMenu::item:selected{
+    background-color: #0d9488;
+}
+QInputDialog{
+    background-color: hsla(217, 28%, 15%, 1.0);
+}
+QInputDialog QLabel{
+    color: hsla(210, 20%, 93%, 1.0);
+    font-size: 17px;
+}
+QInputDialog QSpinBox{
+    background-color: hsla(218, 32%, 11%, 1.0);
+    color: hsla(210, 20%, 93%, 1.0);
+    border: 1px solid hsla(217, 20%, 35%, 1.0);
+    border-radius: 6px;
+    padding: 6px;
+}
+QInputDialog QPushButton{
+    background-color: #64748b;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 6px 16px;
+}
+QLabel#category_name{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 17px;
+    color: hsla(210, 20%, 93%, 1.0);
+    background: transparent;
+}
+QLabel#category_count{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 17px;
+    font-weight: bold;
+    color: hsla(215, 16%, 65%, 1.0);
+    background: transparent;
+}
+QLineEdit#student_name_input {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    background-color: hsla(218, 32%, 11%, 1.0);
+    border: 1px solid hsla(217, 20%, 35%, 1.0);
+    border-radius: 6px;
+    color: hsla(210, 20%, 93%, 1.0);
+    font-size: 17px;
+    padding: 8px 10px;
+}
+QLabel#notification_label{
+    font-family: "Inter", "Segoe UI", sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: #b91c1c;
+    color: #fee2e2;
+    border: 1px solid #dc2626;
+    border-radius: 8px;
+    padding: 8px 14px;
+}
+
+QMessageBox{
+    background-color: hsla(217, 28%, 15%, 1.0);
+}
+QMessageBox QLabel{
+    color: hsla(210, 20%, 93%, 1.0);
+    font-size: 17px;
+}
+QMessageBox QPushButton{
+    background-color: #64748b;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 6px 16px;
+}

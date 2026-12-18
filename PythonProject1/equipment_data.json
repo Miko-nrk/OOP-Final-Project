@@ -1,0 +1,379 @@
+{
+  "equipment": [
+    {
+      "equipment_id": "EQ-ELE-01",
+      "name": "Soldering Iron",
+      "category": "Electronics",
+      "quantity": 5,
+      "available": 4,
+      "maintenance": 0
+    },
+    {
+      "equipment_id": "EQ-ASS-02",
+      "name": "Screwdrivers",
+      "category": "Assembly",
+      "quantity": 5,
+      "available": 3,
+      "maintenance": 0
+    },
+    {
+      "equipment_id": "EQ-ASS-03",
+      "name": "Wrenches",
+      "category": "Assembly",
+      "quantity": 5,
+      "available": 4,
+      "maintenance": 0
+    },
+    {
+      "equipment_id": "EQ-LAB-01",
+      "name": "Erlenmeyer Flask",
+      "category": "Laboratory",
+      "quantity": 5,
+      "available": 0,
+      "maintenance": 5
+    },
+    {
+      "equipment_id": "EQ-LAB-02",
+      "name": "Test Tubes",
+      "category": "Laboratory",
+      "quantity": 10,
+      "available": 10,
+      "maintenance": 0
+    },
+    {
+      "equipment_id": "EQ-LAB-03",
+      "name": "Pipettes",
+      "category": "Laboratory",
+      "quantity": 10,
+      "available": 0,
+      "maintenance": 10
+    },
+    {
+      "equipment_id": "EQ-ELE-02",
+      "name": "Oscilloscope",
+      "category": "Electronics",
+      "quantity": 3,
+      "available": 3,
+      "maintenance": 0
+    },
+    {
+      "equipment_id": "EQ-ELE-03",
+      "name": "Breadboards",
+      "category": "Electronics",
+      "quantity": 15,
+      "available": 15,
+      "maintenance": 0
+    },
+    {
+      "equipment_id": "EQ-ELE-04",
+      "name": "Arduino / Raspberry Pi kits",
+      "category": "Electronics",
+      "quantity": 3,
+      "available": 3,
+      "maintenance": 0
+    },
+    {
+      "equipment_id": "EQ-TEL-01",
+      "name": "Multimeter",
+      "category": "Telecom",
+      "quantity": 10,
+      "available": 0,
+      "maintenance": 10
+    },
+    {
+      "equipment_id": "EQ-TEL-02",
+      "name": "Pliers",
+      "category": "Telecom",
+      "quantity": 10,
+      "available": 10,
+      "maintenance": 0
+    },
+    {
+      "equipment_id": "EQ-ELE-05",
+      "name": "Soldering Iron",
+      "category": "Electronics",
+      "quantity": 3,
+      "available": 3,
+      "maintenance": 0
+    },
+    {
+      "equipment_id": "EQ-ELE-06",
+      "name": "PS5 Pro",
+      "category": "Electronics",
+      "quantity": 5,
+      "available": 5,
+      "maintenance": 0
+    },
+    {
+      "equipment_id": "EQ-ELE-07",
+      "name": "Demo",
+      "category": "Electronics",
+      "quantity": 3,
+      "available": 0,
+      "maintenance": 3
+    },
+    {
+      "equipment_id": "EQ-ELE-08",
+      "name": "Demo Eq",
+      "category": "Electronics",
+      "quantity": 3,
+      "available": 0,
+      "maintenance": 3
+    },
+    {
+      "equipment_id": "EQ-TEL-03",
+      "name": "Demo Equipment",
+      "category": "Telecom",
+      "quantity": 10,
+      "available": 10,
+      "maintenance": 0
+    },
+    {
+      "equipment_id": "EQ-ELE-09",
+      "name": "Soldering Iron",
+      "category": "Electronics",
+      "quantity": 4,
+      "available": 4,
+      "maintenance": 0
+    }
+  ],
+  "students": [
+    {
+      "student_id": "2025004047",
+      "name": "Miko Cruz",
+      "course": ""
+    },
+    {
+      "student_id": "2025004048",
+      "name": "Miko Cruz",
+      "course": ""
+    },
+    {
+      "student_id": "2025004040",
+      "name": "Miko Cruz",
+      "course": ""
+    },
+    {
+      "student_id": "2025005174",
+      "name": "Drew Clemente",
+      "course": ""
+    },
+    {
+      "student_id": "12345",
+      "name": "abcde",
+      "course": ""
+    },
+    {
+      "student_id": "2025004378",
+      "name": "Clark Cruz",
+      "course": ""
+    },
+    {
+      "student_id": "1234234",
+      "name": "qweqwe",
+      "course": ""
+    }
+  ],
+  "transactions": [
+    {
+      "student_id": "2025004047",
+      "equipment_id": "EQ-ELE-01",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-10-29T23:50:11.036096",
+      "returned_at": "2026-10-29T23:51:14.820700",
+      "status": "Returned"
+    },
+    {
+      "student_id": "2025004048",
+      "equipment_id": "EQ-ASS-02",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-10-29T23:50:28.785883",
+      "returned_at": "2026-10-29T23:50:49.997097",
+      "status": "Returned"
+    },
+    {
+      "student_id": "2025004047",
+      "equipment_id": "EQ-ELE-01",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-10-29T23:51:39.061243",
+      "returned_at": "2026-10-30T22:40:30.496057",
+      "status": "Returned"
+    },
+    {
+      "student_id": "2025004040",
+      "equipment_id": "EQ-ELE-01",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-10-30T00:07:16.403534",
+      "returned_at": "2026-10-30T00:07:44.706661",
+      "status": "Returned"
+    },
+    {
+      "student_id": "2025004047",
+      "equipment_id": "EQ-ASS-02",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-10-30T22:40:51.787109",
+      "returned_at": "2026-11-06T13:31:31.454427",
+      "status": "Returned"
+    },
+    {
+      "student_id": "2025004047",
+      "equipment_id": "EQ-ELE-01",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-10-30T22:41:05.217169",
+      "returned_at": "2026-11-06T13:31:53.677191",
+      "status": "Returned"
+    },
+    {
+      "student_id": "2025004047",
+      "equipment_id": "EQ-ASS-03",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-10-30T22:41:17.906199",
+      "returned_at": "2026-11-06T13:27:22.927957",
+      "status": "Returned"
+    },
+    {
+      "student_id": "2025005174",
+      "equipment_id": "EQ-LAB-02",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-11-02T22:44:00.893375",
+      "returned_at": "2026-11-06T13:30:12.021036",
+      "status": "Returned"
+    },
+    {
+      "student_id": "12345",
+      "equipment_id": "EQ-ELE-01",
+      "duration": "5 Days",
+      "borrowed_at": "2026-11-05T22:50:10.547692",
+      "returned_at": "2026-11-05T22:50:43.225830",
+      "status": "Returned"
+    },
+    {
+      "student_id": "12345",
+      "equipment_id": "EQ-ELE-01",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-11-05T22:59:59.007142",
+      "returned_at": "2026-11-05T23:00:34.387523",
+      "status": "Returned"
+    },
+    {
+      "student_id": "12345",
+      "equipment_id": "EQ-TEL-02",
+      "duration": "1 Hour",
+      "borrowed_at": "2026-11-06T11:06:03.300913",
+      "returned_at": "2026-11-06T11:06:12.803584",
+      "status": "Returned"
+    },
+    {
+      "student_id": "12345",
+      "equipment_id": "EQ-TEL-02",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-11-06T13:02:24.684027",
+      "returned_at": "2026-11-06T13:31:12.118228",
+      "status": "Returned"
+    },
+    {
+      "student_id": "2025004378",
+      "equipment_id": "EQ-LAB-02",
+      "duration": "1 Hour",
+      "borrowed_at": "2026-11-06T13:30:47.248053",
+      "returned_at": "2026-11-06T13:38:24.813777",
+      "status": "Returned"
+    },
+    {
+      "student_id": "2025004047",
+      "equipment_id": "EQ-ELE-01",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-11-06T13:39:10.552704",
+      "returned_at": "2026-11-06T23:30:37.853627",
+      "status": "Returned"
+    },
+    {
+      "student_id": "2025004047",
+      "equipment_id": "EQ-ASS-02",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-11-06T13:39:21.172282",
+      "returned_at": "2026-11-06T23:30:52.036839",
+      "status": "Returned"
+    },
+    {
+      "student_id": "1234234",
+      "equipment_id": "EQ-ELE-01",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-11-06T14:32:19.722187",
+      "returned_at": "2026-11-06T23:30:24.434594",
+      "status": "Returned"
+    },
+    {
+      "student_id": "2025005174",
+      "equipment_id": "EQ-ELE-06",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-11-06T14:36:27.623810",
+      "returned_at": "2026-11-06T23:31:04.410174",
+      "status": "Returned"
+    },
+    {
+      "student_id": "12345",
+      "equipment_id": "EQ-ASS-02",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-11-06T23:38:23.639968",
+      "returned_at": "2026-11-06T23:53:19.766546",
+      "status": "Returned"
+    },
+    {
+      "student_id": "12345",
+      "equipment_id": "EQ-ELE-01",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-11-06T23:47:19.649528",
+      "returned_at": "2026-11-06T23:53:13.290483",
+      "status": "Returned"
+    },
+    {
+      "student_id": "12345",
+      "equipment_id": "EQ-ASS-03",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-11-06T23:50:55.656226",
+      "returned_at": "2026-11-06T23:53:27.186724",
+      "status": "Returned"
+    },
+    {
+      "student_id": "12345",
+      "equipment_id": "EQ-ELE-01",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-11-06T23:56:14.497754",
+      "returned_at": "2026-11-06T23:56:34.493393",
+      "status": "Returned"
+    },
+    {
+      "student_id": "12345",
+      "equipment_id": "EQ-ASS-02",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-11-06T23:58:04.125773",
+      "returned_at": null,
+      "status": "Borrowed"
+    },
+    {
+      "student_id": "2025004047",
+      "equipment_id": "EQ-ELE-01",
+      "duration": "More than 1 Week",
+      "borrowed_at": "2026-11-07T12:55:13.681055",
+      "returned_at": null,
+      "status": "Borrowed"
+    },
+    {
+      "student_id": "2025004047",
+      "equipment_id": "EQ-ASS-02",
+      "duration": "1 Hour",
+      "borrowed_at": "2026-11-07T12:59:27.636966",
+      "returned_at": null,
+      "status": "Borrowed"
+    },
+    {
+      "student_id": "2025004047",
+      "equipment_id": "EQ-ASS-03",
+      "duration": "1 Hour",
+      "borrowed_at": "2026-11-07T12:59:37.270503",
+      "returned_at": null,
+      "status": "Borrowed"
+    }
+  ]
+}
